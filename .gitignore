@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.blend1
+*.log
+.env*
+.DS_Store
+# Blender intermediates include workstation paths. Rebuild via studio/render.py and export.py.
+studio/*.blend
+studio/can[0-4].png
+.azure/
+.env
+*.pem

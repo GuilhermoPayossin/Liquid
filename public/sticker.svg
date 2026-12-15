@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<g transform="rotate(-14 150 150)" stroke-linejoin="round"><path id="bolt" d="M148 36 277 36 157 129 220 129 40 272 112 169 36 169Z" stroke="#fffef2" stroke-width="32" fill="#ff5817"/><use href="#bolt" stroke="#151311" stroke-width="12"/><path d="M148 36 277 36 157 129 220 129 40 272 112 169 36 169Z" fill="#ff5817" stroke="#16130e" stroke-width="9"/>
+<path d="m23 56 18 21 29-8-16 25 17 25-29-8-18 22 1-29-25-10 26-10z" stroke="#fff" stroke-width="7" fill="#17150f"/></g></svg>
